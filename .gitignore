@@ -1,0 +1,50 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/db.sqlite3
+*.sqlite3
+
+# Django
+**/staticfiles/
+**/media/
+
+# Next.js
+**/node_modules/
+**/.next/
+**/out/
+
+# Build files
+dist/
+build/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local manual test scripts (may contain test credentials)
+backend/manual_test_*.py
+
+# Supabase dashboard export
+product-images/*.html
+
+# Local recovery backups
+recovery-backups/
+
+# Supabase exported webpage resources
+product-images/*_files/
+
+# Old artisan page backup
+frontend/app/artisan/page-backup.tsx
+
+# Local Supabase SQL export
+Supabase Snippet Check Create Customer Order Function.csv
